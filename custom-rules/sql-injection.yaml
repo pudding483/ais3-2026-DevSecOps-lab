@@ -1,0 +1,5 @@
+rules:
+  - id: sql-fstring-injection
+    pattern: |
+      $VAR = f"...{ 【填空】 }..."
+    languages: [python]
